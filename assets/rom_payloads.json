@@ -1,0 +1,72 @@
+{
+  "images": [
+    {
+      "id": "castle-excellent-japan-hsp-05",
+      "file": "Castle Excellent (J).nes",
+      "size": 65552,
+      "sha1": "42f7975da9a68a74e141353eb6e2bdc676fc1f77"
+    },
+    {
+      "id": "castlequest-usa",
+      "file": "Castlequest (U) [!].nes",
+      "size": 65552,
+      "sha1": "600b0d2ae76722a62b42be02c0b0becd7ff0a178"
+    }
+  ],
+  "output": "assets/generated",
+  "assets": [
+    {
+      "path": "audio/music-mml.bin",
+      "size": 1574,
+      "sha1": "8f2f2cfcda766c0494601bc6f97d30f87fb8817a",
+      "sources": {
+        "castle-excellent-japan-hsp-05": 15351,
+        "castlequest-usa": 15351
+      }
+    },
+    {
+      "path": "audio/stepped-sfx.bin",
+      "size": 20,
+      "sha1": "c14ca160bbd1796b6efb877358745b5d0c5c1ac8",
+      "sources": {
+        "castle-excellent-japan-hsp-05": 17465,
+        "castlequest-usa": 17465
+      }
+    },
+    {
+      "path": "palettes/castle-map.bin",
+      "size": 32,
+      "sha1": "d1e8c6d3db7786e0f8a64c74a151aa030c326fa5",
+      "sources": {
+        "castle-excellent-japan-hsp-05": 17709,
+        "castlequest-usa": 17709
+      }
+    },
+    {
+      "path": "palettes/completion.bin",
+      "size": 16,
+      "sha1": "0680a6582d6555ba5350cb4ccbeecd56848271bf",
+      "sources": {
+        "castle-excellent-japan-hsp-05": 17677,
+        "castlequest-usa": 17677
+      }
+    },
+    {
+      "path": "palettes/rooms.bin",
+      "size": 32,
+      "sha1": "8894090136fc31b42d80a76175fc676703738771",
+      "sources": {
+        "castle-excellent-japan-hsp-05": 17741,
+        "castlequest-usa": 17741
+      }
+    },
+    {
+      "path": "palettes/title-castle-excellent-japan-hsp-05.bin",
+      "size": 16,
+      "sha1": "c78f4b91b997e1320640855d3d51938cb6116e42",
+      "sources": {
+        "castle-excellent-japan-hsp-05": 17693
+      }
+    }
+  ]
+}
