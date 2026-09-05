@@ -1,5 +1,5 @@
-; Preservation PRG before the NMI frame handler
-; CPU range $B7FD-$C55C
+; Preservation PRG before shared screen palettes
+; CPU range $B7FD-$C4FC
 ; Generated deterministically from pinned Ghidra/GhidraNes facts
 ; Keep byte-identical through make verify
 
@@ -997,14 +997,3 @@ Label_C4E2:
     STA PPU_ADDR
     STA PPU_ADDR
     RTS
-    .incbin "assets/generated/palettes/completion.bin", $0, $10  ; rom-asset .byte
-    .incbin "assets/generated/palettes/title-castle-excellent-japan-hsp-05.bin", $0, $10  ; rom-asset .byte
-    .incbin "assets/generated/palettes/castle-map.bin", $0, $10  ; rom-asset .byte
-    .incbin "assets/generated/palettes/castle-map.bin", $10, $B  ; rom-asset .byte
-    ROL $0F,X
-    BIT $1A
-    .incbin "assets/generated/palettes/castle-map.bin", $1F, $1  ; rom-asset .byte
-
-RoomPaletteData:
-    .incbin "assets/generated/palettes/rooms.bin", $0, $10  ; rom-asset .byte
-    .incbin "assets/generated/palettes/rooms.bin", $10, $10  ; rom-asset .byte
