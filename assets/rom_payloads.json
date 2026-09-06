@@ -67,6 +67,14 @@
       "sources": {
         "castle-excellent-japan-hsp-05": 17693
       }
+    },
+    {
+      "path": "palettes/title-castlequest-usa.bin",
+      "size": 16,
+      "sha1": "00f39cdeb8b044a0b1a50c239b78ca0fc2cac644",
+      "sources": {
+        "castlequest-usa": 17693
+      }
     }
   ]
 }
