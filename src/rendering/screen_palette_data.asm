@@ -7,11 +7,7 @@ CompletionPaletteData:
     .incbin "assets/generated/palettes/completion.bin", $0, $10  ; rom-asset .byte
 
 TitlePaletteData:
-.if CASTLEQUEST_USA
-    .incbin "assets/generated/palettes/title-castlequest-usa.bin", $0, $10  ; rom-asset .byte
-.else
-    .incbin "assets/generated/palettes/title-castle-excellent-japan-hsp-05.bin", $0, $10  ; rom-asset .byte
-.endif
+    .incbin RevisionTitlePaletteAsset
 
 CastleMapPaletteData:
     .incbin "assets/generated/palettes/castle-map.bin", $0, $10  ; rom-asset .byte
