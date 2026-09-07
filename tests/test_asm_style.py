@@ -1,12 +1,12 @@
 from __future__ import annotations
 
-from rom_assets import read_source_text
+from scripts.build.rom_assets import read_source_text
 
 import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.asm_style import format_file, lint_file
+from scripts.validation.asm_style import format_file, lint_file
 
 
 class AssemblyStyleTests(unittest.TestCase):
