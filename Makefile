@@ -332,6 +332,13 @@ release-check:
 clean:
 	$(RUN_TOOL) build.project clean --path build
 
+# `make hooks`, once per clone, makes Git check every commit and push for stop
+# words and run `make lint` and `make format-check` first (Retrolarium Kit's
+# rltool hooks; the stop-word list lives outside the repositories).
+.PHONY: hooks
+hooks:
+	$(RLTOOL) hooks install --project .
+
 # Extract local ROM payloads before tools inspect or assemble the source.
 .PHONY: _rom_assets
 _rom_assets:
