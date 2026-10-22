@@ -77,7 +77,7 @@ studio-check:
 	$(RLTOOL) studio check castle_excellent.rlj --present
 
 lint:
-	$(RLTOOL) lint --only assembly --only text
+	$(RLTOOL) lint
 
 format:
 	$(RLTOOL) lint --fix
