@@ -24,7 +24,8 @@
       "sha1": "42f7975da9a68a74e141353eb6e2bdc676fc1f77",
       "sha256": "fd6214cdc441070b9edab74b9c31ad16007bd0873e32c0c883de4544ca69f261",
       "container": "ines",
-      "mapper": 3
+      "mapper": 3,
+      "invincible": [{ "offset": 3520, "expect": "a50e", "write": "60ea" }]
     },
     {
       "id": "castlequest-usa",
@@ -33,7 +34,8 @@
       "sha1": "600b0d2ae76722a62b42be02c0b0becd7ff0a178",
       "sha256": "35815cd107289a8273fb46dd7c49247a8217ca4e2a7f235fef3aa54566d0ba8c",
       "container": "ines",
-      "mapper": 3
+      "mapper": 3,
+      "invincible": [{ "offset": 3520, "expect": "a50e", "write": "60ea" }]
     }
   ],
   "resources": [
