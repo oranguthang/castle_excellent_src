@@ -1,7 +1,7 @@
 ; Upward, horizontal, and shared collision handlers and the per-frame update
 ; Original CPU range $903F-$93F5
 
-PlayerUpwardRoomCellCollisionHandlerPointers:
+PlayerUpwardRoomCellCollisionPtrs:
     .addr ReturnFromPlayerCollisionHandler  ; cell $00
     .addr ReturnFromPlayerCollisionHandler  ; cell $01
     .addr ReturnFromPlayerCollisionHandler  ; cell $02
@@ -103,7 +103,7 @@ PlayerUpwardRoomCellCollisionHandlerPointers:
     .addr ReturnFromPlayerCollisionHandler  ; cell $62
     .addr ReturnFromPlayerCollisionHandler  ; cell $63
 
-PlayerUpwardRuntimeCollisionHandlerPointerEntries80ToA6:
+PlayerUpwardRuntimeCollisionPtrs80ToA6:
     .addr ReturnFromPlayerCollisionHandler  ; $80
     .addr HandleFairyPlayerCollision  ; $81 Fairy
     .addr ReturnFromPlayerCollisionHandler  ; $82 Princess
@@ -144,7 +144,7 @@ PlayerUpwardRuntimeCollisionHandlerPointerEntries80ToA6:
     .addr ReturnFromPlayerCollisionHandler  ; $A5 ObjectDraggableLiftBottom
     .addr StartPlayerDeathTransition  ; $A6 ObjectKnightArrow
 
-PlayerHorizontalRoomCellCollisionHandlerPointers:
+PlayerHorizRoomCellCollisionPtrs:
     .addr ReturnFromPlayerCollisionHandler  ; cell $00
     .addr ReturnFromPlayerCollisionHandler  ; cell $01
     .addr ReturnFromPlayerCollisionHandler  ; cell $02
@@ -246,7 +246,7 @@ PlayerHorizontalRoomCellCollisionHandlerPointers:
     .addr ReturnFromPlayerCollisionHandler  ; cell $62
     .addr ReturnFromPlayerCollisionHandler  ; cell $63
 
-PlayerHorizontalRuntimeCollisionHandlerPointerEntries80ToA6:
+PlayerHorizRuntimeCollisionPtrs80ToA6:
     .addr ReturnFromPlayerCollisionHandler  ; $80
     .addr HandleFairyPlayerCollision  ; $81 Fairy
     .addr ReturnFromPlayerCollisionHandler  ; $82 Princess

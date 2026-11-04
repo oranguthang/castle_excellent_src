@@ -184,7 +184,7 @@ CommitAnimatedCellPlayerDisplacement:
 ReturnFromAnimatedCellPlayerDisplacement:
     RTS
 
-MovePlayerRightOnDecrementingAnimatedCell:
+MovePlayerRightOnDecrementingAnimCell:
     LDA PlayerXLo
     CLC
     ADC #AnimatedCellPlayerStep

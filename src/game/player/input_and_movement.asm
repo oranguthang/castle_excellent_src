@@ -106,16 +106,16 @@ DispatchPlayerUpwardCollision:
     ASL A
     TAX
     BCS SelectPlayerUpwardRuntimeHandler
-    LDA PlayerUpwardRoomCellCollisionHandlerPointers,X
+    LDA PlayerUpwardRoomCellCollisionPtrs,X
     STA PlayerMovementCollisionHandlerPointerLo
-    LDA PlayerUpwardRoomCellCollisionHandlerPointers + 1,X
+    LDA PlayerUpwardRoomCellCollisionPtrs + 1,X
     STA PlayerMovementCollisionHandlerPointerHi
     JMP InvokePlayerUpwardCollisionHandler
 
 SelectPlayerUpwardRuntimeHandler:
-    LDA PlayerUpwardRuntimeCollisionHandlerPointerEntries80ToA6,X
+    LDA PlayerUpwardRuntimeCollisionPtrs80ToA6,X
     STA PlayerMovementCollisionHandlerPointerLo
-    LDA PlayerUpwardRuntimeCollisionHandlerPointerEntries80ToA6 + 1,X
+    LDA PlayerUpwardRuntimeCollisionPtrs80ToA6 + 1,X
     STA PlayerMovementCollisionHandlerPointerHi
 
 InvokePlayerUpwardCollisionHandler:
@@ -205,16 +205,16 @@ DispatchPlayerDownwardCollision:
     ASL A
     TAX
     BCS SelectPlayerDownwardRuntimeHandler
-    LDA PlayerDownwardRoomCellCollisionHandlerPointers,X
+    LDA PlayerDownwardRoomCellCollisionPtrs,X
     STA PlayerMovementCollisionHandlerPointerLo
-    LDA PlayerDownwardRoomCellCollisionHandlerPointers + 1,X
+    LDA PlayerDownwardRoomCellCollisionPtrs + 1,X
     STA PlayerMovementCollisionHandlerPointerHi
     JMP InvokePlayerDownwardCollisionHandler
 
 SelectPlayerDownwardRuntimeHandler:
-    LDA PlayerDownwardRuntimeCollisionHandlerPointerEntries80ToA6,X
+    LDA PlayerDownwardRuntimeCollisionPtrs80ToA6,X
     STA PlayerMovementCollisionHandlerPointerLo
-    LDA PlayerDownwardRuntimeCollisionHandlerPointerEntries80ToA6 + 1,X
+    LDA PlayerDownwardRuntimeCollisionPtrs80ToA6 + 1,X
     STA PlayerMovementCollisionHandlerPointerHi
 
 InvokePlayerDownwardCollisionHandler:
@@ -433,16 +433,16 @@ DispatchPlayerHorizontalCollision:
     ASL A
     TAX
     BCS SelectPlayerHorizontalRuntimeHandler
-    LDA PlayerHorizontalRoomCellCollisionHandlerPointers,X
+    LDA PlayerHorizRoomCellCollisionPtrs,X
     STA PlayerMovementCollisionHandlerPointerLo
-    LDA PlayerHorizontalRoomCellCollisionHandlerPointers + 1,X
+    LDA PlayerHorizRoomCellCollisionPtrs + 1,X
     STA PlayerMovementCollisionHandlerPointerHi
     JMP InvokePlayerHorizontalCollisionHandler
 
 SelectPlayerHorizontalRuntimeHandler:
-    LDA PlayerHorizontalRuntimeCollisionHandlerPointerEntries80ToA6,X
+    LDA PlayerHorizRuntimeCollisionPtrs80ToA6,X
     STA PlayerMovementCollisionHandlerPointerLo
-    LDA PlayerHorizontalRuntimeCollisionHandlerPointerEntries80ToA6 + 1,X
+    LDA PlayerHorizRuntimeCollisionPtrs80ToA6 + 1,X
     STA PlayerMovementCollisionHandlerPointerHi
 
 InvokePlayerHorizontalCollisionHandler:

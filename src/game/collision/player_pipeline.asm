@@ -161,10 +161,10 @@ TestPlayerCollisionObjectHorizontalSpan:
     LDA RuntimeObjectRecords,X
     JSR GetRuntimeObjectSolidFlag
     CLC
-    BEQ ApplyPlayerCollisionObjectPassThroughFilter
+    BEQ ApplyPlayerObjectPassThroughFilter
     SEC
 
-ApplyPlayerCollisionObjectPassThroughFilter:
+ApplyPlayerObjectPassThroughFilter:
     LDA RuntimeObjectRecords,X
     JSR GetEnemyTypeFilter
     BNE ReturnPlayerObjectCollision
@@ -237,7 +237,7 @@ RuntimeObjectOffsetByCount:
     .byte $00, $06, $0C, $12, $18, $1E, $24, $2A, $30, $36, $3C, $42, $48, $4E, $54, $5A
     .byte $60, $66, $6C, $72, $78, $7E, $84, $8A, $90
 
-PlayerDownwardRoomCellCollisionHandlerPointers:
+PlayerDownwardRoomCellCollisionPtrs:
     .addr ReturnFromPlayerCollisionHandler  ; cell $00
     .addr ReturnFromPlayerCollisionHandler  ; cell $01
     .addr ReturnFromPlayerCollisionHandler  ; cell $02
@@ -291,18 +291,18 @@ PlayerDownwardRoomCellCollisionHandlerPointers:
     .addr ReturnFromPlayerCollisionHandler  ; cell $32
     .addr ReturnFromPlayerCollisionHandler  ; cell $33
     .addr ReturnFromPlayerCollisionHandler  ; cell $34
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $35
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $36
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $37
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $38
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $39
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $3A
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $3B
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $3C
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $3D
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $3E
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $3F
-    .addr MovePlayerRightOnDecrementingAnimatedCell  ; cell $40
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $35
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $36
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $37
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $38
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $39
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $3A
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $3B
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $3C
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $3D
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $3E
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $3F
+    .addr MovePlayerRightOnDecrementingAnimCell  ; cell $40
     .addr ReturnFromPlayerCollisionHandler  ; cell $41
     .addr ReturnFromPlayerCollisionHandler  ; cell $42
     .addr ReturnFromPlayerCollisionHandler  ; cell $43
@@ -339,7 +339,7 @@ PlayerDownwardRoomCellCollisionHandlerPointers:
     .addr ReturnFromPlayerCollisionHandler  ; cell $62
     .addr ReturnFromPlayerCollisionHandler  ; cell $63
 
-PlayerDownwardRuntimeCollisionHandlerPointerEntries80ToA6:
+PlayerDownwardRuntimeCollisionPtrs80ToA6:
     .addr ReturnFromPlayerCollisionHandler  ; $80
     .addr HandleFairyPlayerCollision  ; $81 Fairy
     .addr ReturnFromPlayerCollisionHandler  ; $82 Princess
