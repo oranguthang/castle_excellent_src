@@ -274,16 +274,16 @@ ReturnFromUpdateSoundEffects:
     RTS
 
 TriangleSoundEffect2PeriodLow:
-    .incbin "assets/generated/audio/stepped-sfx.bin", $0, $4  ; rom-asset .byte
+    .incbin "assets/generated/audio/stepped-sfx.bin", $0000, $0004
 
 InventorySoundEffectPeriodLow:
-    .incbin "assets/generated/audio/stepped-sfx.bin", $4, $4  ; rom-asset .byte
+    .incbin "assets/generated/audio/stepped-sfx.bin", $0004, $0004
 
 NoiseSoundEffect4Volume:
-    .incbin "assets/generated/audio/stepped-sfx.bin", $8, $4  ; rom-asset .byte
+    .incbin "assets/generated/audio/stepped-sfx.bin", $0008, $0004
 
 NoiseSoundEffect4Period:
-    .incbin "assets/generated/audio/stepped-sfx.bin", $C, $4  ; rom-asset .byte
+    .incbin "assets/generated/audio/stepped-sfx.bin", $000C, $0004
 
 NoiseSoundEffect4Length:
-    .incbin "assets/generated/audio/stepped-sfx.bin", $10, $4  ; rom-asset .byte
+    .incbin "assets/generated/audio/stepped-sfx.bin", $0010, $0004

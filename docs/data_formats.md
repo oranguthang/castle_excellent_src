@@ -563,6 +563,10 @@ real controller leaves the demo at any time. The Studio edits it as `title-demo`
 
 ## Sound effect parameters
 
+`make split` extracts the stepped effect tables, MML bank and screen palettes
+into `assets/generated/`. The assembler still emits the MML loop addresses from
+labels, so relocated builds keep their targets.
+
 Five four-byte tables at `$C429-$C43C` (`src/audio/sound_effects.asm`) hold the
 stepped sound effects. Each effect's start routine writes its first values
 directly; then each time the channel's length counter runs out, the update

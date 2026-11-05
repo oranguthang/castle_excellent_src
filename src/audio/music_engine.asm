@@ -501,84 +501,73 @@ ApuPeriodTable:
 
 ; MML music streams, one ASCII command each; docs/data_formats.md lists them
 MusicMmlData:
-    .incbin "assets/generated/audio/music-mml.bin", $0, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $40, $16  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0000, $0056
     .addr MusicMmlData
 
 Track0Pulse2MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $58, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $98, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $D8, $2D  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0058, $00AD
     .addr Track0Pulse2MusicStream
 
 Track0TriangleMusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $107, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $147, $1F  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0107, $005F
     .addr Track0TriangleMusicStream
 
 Track1Pulse1MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $168, $2F  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0168, $002F
     .addr Track1Pulse1MusicStream
 
 Track1Pulse2MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $199, $37  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0199, $0037
     .addr Track1Pulse2MusicStream
 
 Track1TriangleMusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $1D2, $39  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $01D2, $0039
     .addr Track1TriangleMusicStream
 
 Track2PulseMusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $20D, $23  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $020D, $0023
 
 UnreferencedMusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $230, $21  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0230, $0021
 
 Track2TriangleMusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $251, $25  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0251, $0025
 
 Track3Pulse1MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $276, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $2B6, $1D  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0276, $005D
     .addr Track3Pulse1MusicStream
 
 Track3Pulse2MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $2D5, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $315, $1D  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $02D5, $005D
     .addr Track3Pulse2MusicStream
 
 Track3TriangleMusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $334, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $374, $35  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0334, $0075
     .addr Track3TriangleMusicStream
 
 Track4Pulse1MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $3AB, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $3EB, $29  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $03AB, $0069
 
 Track4Pulse2MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $414, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $454, $22  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0414, $0062
 
 Track4TriangleMusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $476, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $4B6, $4  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0476, $0044
 
 Track5Pulse1MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $4BA, $3D  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $04BA, $003D
 
 Track5Pulse2MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $4F7, $39  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $04F7, $0039
 
 Track5TriangleMusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $530, $41  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0530, $0041
 
 SharedTrack6And7MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $571, $2D  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $0571, $002D
 
 Track7Pulse2MusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $59E, $3D  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $059E, $003D
 
 Track7TriangleMusicStream:
-    .incbin "assets/generated/audio/music-mml.bin", $5DB, $40  ; rom-asset .byte
-    .incbin "assets/generated/audio/music-mml.bin", $61B, $B  ; rom-asset .byte
+    .incbin "assets/generated/audio/music-mml.bin", $05DB, $004B
